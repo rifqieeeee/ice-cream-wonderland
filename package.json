@@ -1,0 +1,19 @@
+{
+  "name": "ice-cream-wonderland",
+  "version": "1.0.0",
+  "description": "Ice Cream Wonderland - game membuat es krim 3D untuk anak usia 4-8 tahun",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node tests/logic.test.mjs"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.11"
+  }
+}
